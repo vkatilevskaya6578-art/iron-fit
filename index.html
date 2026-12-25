@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="IRON FIT — демонстрационный сайт фитнес-клуба. Тренировки, абонементы и тренеры.">
+<title>IRON FIT — Фитнес-клуб</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="wrap nav">
+<a class="logo" href="#home">IRON<span>FIT</span><i>.</i></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню">☰</button>
+<nav id="menu"><a href="#training">Тренировки</a><a href="#plans">Абонементы</a><a href="#team">Тренеры</a><a href="#contact">Контакты</a></nav>
+<a class="button header-cta" href="#contact">Начать тренировку ↗</a>
+</div></header>
+<main id="home">
+<section class="hero">
+<div class="hero-photo photo tile-0" role="img" aria-label="Тренировка в современном спортивном зале"></div>
+<div class="wrap hero-inner"><div class="hero-copy">
+<p class="eyebrow"><span></span> ФИТНЕС-КЛУБ / СИЛА И ДВИЖЕНИЕ</p>
+<h1>СТАНЬ<br>СИЛЬНЕЕ<span>.</span></h1>
+<p class="hero-desc">Тренируйся в своём ритме. Открой новые возможности вместе с IRON FIT — от первой тренировки до личных рекордов.</p>
+<div class="actions"><a class="button" href="#plans">Выбрать абонемент ↗</a><a class="outline" href="#training">Наши тренировки</a></div>
+</div></div>
+<div class="hero-strip"><div class="wrap strip"><span>СИЛА</span><b>✳</b><span>ВЫНОСЛИВОСТЬ</span><b>✳</b><span>ДВИЖЕНИЕ</span><b>✳</b><span>БАЛАНС</span></div></div>
+</section>
+<section class="section wrap" id="training">
+<div class="heading"><div><p class="eyebrow"><span></span> НАПРАВЛЕНИЯ</p><h2>ТВОЙ РИТМ.<br><em>ТВОИ ЦЕЛИ.</em></h2></div><p>Выбери формат тренировок, который подходит именно тебе.</p></div>
+<div class="training-grid">
+<article class="training"><div class="photo tile-1" role="img" aria-label="Силовая тренировка со штангой"></div><div class="card-content"><p class="small">01 / STRENGTH</p><h3>Силовые</h3><p>Работа с весами, техника упражнений и развитие силы.</p><a href="#contact">Попробовать ↗</a></div></article>
+<article class="training"><div class="photo tile-2" role="img" aria-label="Функциональная тренировка"></div><div class="card-content"><p class="small">02 / FUNCTIONAL</p><h3>Функциональные</h3><p>Динамичные упражнения для координации и выносливости.</p><a href="#contact">Попробовать ↗</a></div></article>
+<article class="training"><div class="photo tile-3" role="img" aria-label="Спортсменка на растяжке"></div><div class="card-content"><p class="small">03 / MOBILITY</p><h3>Стретчинг</h3><p>Мягкая работа над гибкостью и подвижностью.</p><a href="#contact">Попробовать ↗</a></div></article>
+</div></section>
+<section class="section plans-section" id="plans"><div class="wrap">
+<div class="heading"><div><p class="eyebrow"><span></span> АБОНЕМЕНТЫ</p><h2>ИНВЕСТИРУЙ<br><em>В СЕБЯ.</em></h2></div><p>Прозрачные условия. Выбери подходящий формат.</p></div>
+<div class="plans-grid">
+<article class="plan"><h3>START</h3><p class="price">2 490 ₽<small>/месяц</small></p><ul><li>Тренажёрный зал</li><li>Самостоятельные тренировки</li><li>Раздевалки и душевые</li></ul><button class="outline choose" data-plan="start">Выбрать START ↗</button></article>
+<article class="plan featured"><div class="tag">Полный доступ</div><h3>PRO</h3><p class="price">3 990 ₽<small>/месяц</small></p><ul><li>Всё из START</li><li>Групповые занятия</li><li>Вводная тренировка</li></ul><button class="button choose" data-plan="pro">Выбрать PRO ↗</button></article>
+<article class="plan"><h3>MAX</h3><p class="price">5 990 ₽<small>/месяц</small></p><ul><li>Всё из PRO</li><li>2 персональные тренировки</li><li>Приоритетная запись</li></ul><button class="outline choose" data-plan="max">Выбрать MAX ↗</button></article>
+</div>
+<div class="calc" id="calculator"><div><p class="eyebrow"><span></span> КАЛЬКУЛЯТОР</p><h3>Рассчитай абонемент</h3><p>На 3 месяца −10%, на 6 месяцев −15%.</p></div><div class="calc-controls">
+<label>Тариф<select id="plan"><option value="start">START</option><option value="pro" selected>PRO</option><option value="max">MAX</option></select></label>
+<label>Срок<select id="months"><option value="1">1 месяц</option><option value="3">3 месяца</option><option value="6">6 месяцев</option></select></label>
+</div><div class="calc-result"><span>Итого за весь срок</span><output id="total" aria-live="polite">3 990 ₽</output><a class="button" href="#contact">Оставить заявку ↗</a></div></div>
+<p class="note">Тарифы и цены приведены для демонстрации.</p>
+</div></section>
+<section class="section wrap" id="team"><div class="heading"><div><p class="eyebrow"><span></span> КОМАНДА</p><h2>ТВОИ<br><em>НАСТАВНИКИ.</em></h2></div><p>Пример оформления карточек тренеров клуба.</p></div>
+<div class="team-grid"><article class="coach"><div class="photo tile-4" role="img" aria-label="Портрет фитнес-тренера"></div><div><h3>Алексей</h3><p>Силовой тренинг</p></div></article><article class="coach"><div class="photo tile-5" role="img" aria-label="Портрет фитнес-тренера"></div><div><h3>Мария</h3><p>Функциональные тренировки</p></div></article></div>
+<p class="note">Имена и изображения тренеров демонстрационные.</p></section>
+<section class="section contact-section" id="contact"><div class="wrap contact-grid"><div><p class="eyebrow"><span></span> ПЕРВЫЙ ШАГ</p><h2>НАЧНИ<br><em>СЕГОДНЯ.</em></h2><p>Выбери направление и попробуй интерфейс записи.</p><p>Ежедневно: 07:00–23:00</p><p>+7 (000) 000-00-00</p><p class="note">Демонстрационные контакты.</p></div>
+<form id="booking"><h3>Записаться на тренировку</h3><label>Тестовое имя<input name="name" required minlength="2" maxlength="60" placeholder="Например, Анна"></label><label>Направление<select name="training" required><option value="">Выберите направление</option><option>Силовые</option><option>Функциональные</option><option>Стретчинг</option><option>Абонемент</option></select></label><label>Дата<input type="date" name="date" required></label><button class="button" type="submit">Проверить запись ↗</button><p class="note">Демо-форма. Не вводите реальные персональные данные. Запись не отправляется.</p><p id="status" role="status" aria-live="polite"></p></form></div></section>
+</main><footer><div class="wrap footer"><a class="logo" href="#home">IRON<span>FIT</span><i>.</i></a><p>Демонстрационный проект для портфолио · Изображения созданы ИИ</p><a href="#home">Наверх ↑</a></div></footer>
+</body></html>
